@@ -1,0 +1,7 @@
+---
+- name: User Management Project
+  hosts: local
+  become: yes
+
+  roles:
+    - users
